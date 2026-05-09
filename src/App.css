@@ -1,0 +1,18 @@
+
+@font-face {
+  font-family:alyamama ;
+  src: url("/public/fonts/sairf/Alyamama-Black.ttf");
+  weight: 500px;
+}
+
+@font-face {
+  font-family:alyamama ;
+  src: url("/public/fonts/sairf/Alyamama-Light.ttf");
+  weight: 400px;
+}
+
+@font-face {
+  font-family:alyamama ;
+  src: url("/public/fonts/sairf/Alyamama-Bold.ttf");
+  weight: 600px;
+}
